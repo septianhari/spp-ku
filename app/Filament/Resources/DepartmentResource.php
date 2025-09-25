@@ -32,7 +32,7 @@ class DepartmentResource extends Resource
                 Forms\Components\TextInput::make('cost')
                     ->required()
                     ->numeric()
-                    ->prefix('$'),
+                    ->prefix('Rp'),
             ]);
     }
 
@@ -46,8 +46,9 @@ class DepartmentResource extends Resource
                     ->numeric()
                     ->sortable(),
                 Tables\Columns\TextColumn::make('cost')
-                    ->money()
-                    ->sortable(),
+                    ->numeric()
+                    ->sortable()
+                    ->prefix('Rp'),
                 Tables\Columns\TextColumn::make('created_at')
                     ->dateTime()
                     ->sortable()
